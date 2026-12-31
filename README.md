@@ -6,14 +6,14 @@ I am an Automation Test Engineer with experience in software testing and test au
 
 ### Technical Skills
 
-- **Programming:** Java
+- **Programming:** Java , Python
 - **UI Automation:** Selenium WebDriver, Playwright
 - **Testing Frameworks:** TestNG, Cucumber BDD
 - **Build Tools:** Maven
 - **API Testing:** Postman, REST Assured
 - **CI/CD:** Jenkins
 - **Version Control:** Git, GitHub
-- **Database:** SQL, Oracle
+- **Database:** SQL, MySql
 - **Methodologies:** Agile, Scrum
 
 ### Automation Testing Expertise
