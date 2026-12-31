@@ -43,5 +43,5 @@ I am an Automation Test Engineer with experience in software testing and test au
 
 ### Connect With Me
 
-- LinkedIn: Add your LinkedIn URL
+- LinkedIn: linkedin.com/in/saikumar-vollala-3490062a3
 - GitHub: https://github.com/saikumarv89
