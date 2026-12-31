@@ -2,7 +2,7 @@
 
 ## QA Engineer
 
-I am an Automation Test Engineer with experience in software testing and test automation.
+I am an Automation Test Engineer with 5 years of experience in software testing and test automation.
 
 ### Technical Skills
 
