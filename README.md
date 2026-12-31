@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Sai Kumar Vollala👋
 
-<!--
-**saikumarv89/saikumarv89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Engineer
 
-Here are some ideas to get you started:
+I am an Automation Test Engineer with experience in software testing and test automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Programming:** Java
+- **UI Automation:** Selenium WebDriver, Playwright
+- **Testing Frameworks:** TestNG, Cucumber BDD
+- **Build Tools:** Maven
+- **API Testing:** Postman, REST Assured
+- **CI/CD:** Jenkins
+- **Version Control:** Git, GitHub
+- **Database:** SQL, Oracle
+- **Methodologies:** Agile, Scrum
+
+### Automation Testing Expertise
+
+- Selenium WebDriver automation
+- Page Object Model (POM)
+- Hybrid Automation Framework
+- Data-Driven Testing
+- BDD Framework with Cucumber
+- Functional and Regression Testing
+- API Testing
+- Test Execution and Reporting
+
+### Featured Projects
+
+1. Selenium Java Hybrid Automation Framework
+2. BDD Cucumber Automation Framework
+3. API Testing with Postman
+4. REST Assured API Automation
+
+### Currently Learning
+
+- Advanced Java Automation
+- API Automation
+- Playwright
+- CI/CD Integration
+
+### Connect With Me
+
+- LinkedIn: Add your LinkedIn URL
+- GitHub: https://github.com/saikumarv89
